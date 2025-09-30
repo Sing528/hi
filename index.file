@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tak Shing Environmental Management Company | Professional Cleaning Services Hong Kong</title>
+    <style>
+        body {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: #1e3a8a;
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #1e3a8a;
+            font-size: 1.2rem;
+        }
+
+        .company-info h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .company-info p {
+            margin: 0;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .contact-info {
+            text-align: right;
+            font-size: 0.9rem;
+        }
+
+        /* Navigation */
+        nav {
+            background: #1e40af;
+            padding: 0.5rem 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .nav-btn {
+            background: none;
+            border: none;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+
+        .nav-btn:hover, .nav-btn.active {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Main Content */
+        main {
+            min-height: 70vh;
+            padding: 2rem 0;
+        }
+
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Home Page */
+        .hero {
+            background: #1e3a8a;
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            background: #dc2626;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(220, 38, 38, 0.2);
+        }
+
+        .cta-button:hover {
+            background: #b91c1c;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Services Page */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-header {
+            background: #1e3a8a;
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .service-content {
+            padding: 1.5rem;
+        }
+
+        .service-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .service-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #e5e7eb;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .service-list li:before {
+            content: "✓";
+            color: #10b981;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* About Page */
+        .about-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin: 2rem 0;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline-item {
+            background: #f8fafc;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-left: 4px solid #1e3a8a;
+            border-radius: 0 10px 10px 0;
+        }
+
+        /* Contact Page */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin: 2rem 0;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: #374151;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #1e3a8a;
+        }
+
+        .contact-info-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: #f8fafc;
+            border-radius: 8px;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            color: #1e3a8a;
+        }
+
+        /* Quote Page */
+        .quote-form {
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            max-width: 800px;
+            margin: 2rem auto;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .checkbox-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #1f2937;
+            color: white;
+            padding: 3rem 0 1rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: #60a5fa;
+            margin-bottom: 1rem;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #374151;
+            color: #9ca3af;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .contact-info {
+                text-align: center;
+            }
+
+            .nav-container {
+                gap: 1rem;
+            }
+
+            .nav-btn {
+                padding: 0.5rem 1rem;
+                font-size: 0.9rem;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .bilingual {
+            margin-bottom: 1rem;
+        }
+
+        .english {
+            margin-bottom: 0.5rem;
+        }
+
+        .chinese {
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">TS</div>
+                    <div class="company-info">
+                        <h1>Tak Shing Environmental Management Company</h1>
+                        <p>達成環境管理服務公司 | 20 Years of Professional Excellence</p>
+                    </div>
+                </div>
+                <div class="contact-info">
+                    <div>Tel: 6626 4702</div>
+                    <div>Email: takshingemc5678@gmail.com</div>
+                    <div>Mail: Hunghom Bay P.O. Box 84111</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <div class="nav-container">
+                <button class="nav-btn active" onclick="showPage('home')">Home 主頁</button>
+                <button class="nav-btn" onclick="showPage('services')">Services 服務</button>
+                <button class="nav-btn" onclick="showPage('about')">About Us 關於我們</button>
+                <button class="nav-btn" onclick="showPage('contact')">Contact 聯絡</button>
+                <button class="nav-btn" onclick="showPage('quote')">Get Quote 報價</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <div class="hero">
+                <div class="container">
+                    <h2 class="bilingual">
+                        <div class="english">Welcome Home to Cleanliness & Care</div>
+                        <div class="chinese">歡迎回到清潔與關懷的家園</div>
+                    </h2>
+                    <p class="bilingual">
+                        <div class="english">For over 20 wonderful years, we've been like family to Hong Kong homes and businesses. Let us bring warmth, care, and sparkling cleanliness to your special space.</div>
+                        <div class="chinese">超過20年來，我們一直像家人一樣服務香港的家庭和企業。讓我們為您的特別空間帶來溫暖、關懷和閃亮的清潔。</div>
+                    </p>
+                    <button class="cta-button" onclick="showPage('quote')">
+                        Start Your Clean Journey Today<br>
+                        <small style="font-size: 0.9rem;">立即開始您的清潔之旅</small>
+                    </button>
+                </div>
+            </div>
+
+            <div class="container">
+                <!-- Welcome Message -->
+                <div style="background: #f8fafc; padding: 2.5rem; border-radius: 20px; margin-bottom: 3rem; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 class="bilingual" style="color: #1e3a8a; margin-bottom: 1rem;">
+                        <div class="english">A Warm Welcome from the Tak Shing Family</div>
+                        <div class="chinese">達成家庭的溫暖歡迎</div>
+                    </h3>
+                    <p class="bilingual" style="color: #374151; font-size: 1.1rem; line-height: 1.8;">
+                        <div class="english">Hello dear friend! We're Andy and the entire Tak Shing team, and we're absolutely delighted you're here. For two decades, we've had the privilege of caring for Hong Kong families and businesses like they're our own. Every space we clean, every smile we bring - it's all part of our commitment to making your world a little brighter and more comfortable.</div>
+                        <div class="chinese">親愛的朋友，您好！我們是Andy和整個達成團隊，非常高興您來到這裡。二十年來，我們有幸像照顧自己家人一樣照顧香港的家庭和企業。我們清潔的每一個空間，帶來的每一個微笑，都是我們致力於讓您的世界更加明亮舒適的承諾。</div>
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background: #1e3a8a; color: white; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; font-size: 1.2rem; font-weight: bold;">BUSINESS</div>
+                        <h3 class="bilingual" style="color: #1e3a8a;">
+                            <div class="english">Trusted Business Partner</div>
+                            <div class="chinese">值得信賴的商業夥伴</div>
+                        </h3>
+                        <p class="bilingual" style="color: #374151;">
+                            <div class="english">From cozy family restaurants to prestigious Michelin establishments, we treat every business with the same love and attention we'd give our own.</div>
+                            <div class="chinese">從溫馨的家庭餐廳到著名的米其林餐廳，我們以對待自己事業的愛心和關注來對待每一個企業。</div>
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background: #1e3a8a; color: white; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; font-size: 1.2rem; font-weight: bold;">HOME</div>
+                        <h3 class="bilingual" style="color: #1e3a8a;">
+                            <div class="english">Your Home, Our Heart</div>
+                            <div class="chinese">您的家，我們的心</div>
+                        </h3>
+                        <p class="bilingual" style="color: #374151;">
+                            <div class="english">We understand that your home is your sanctuary. That's why we approach every cleaning with gentle care, respect, and the warmth of family.</div>
+                            <div class="chinese">我們明白您的家是您的聖地。這就是為什麼我們以溫柔的關懷、尊重和家庭的溫暖來對待每一次清潔。</div>
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background: #1e3a8a; color: white; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto; font-size: 1.2rem; font-weight: bold;">ECO</div>
+                        <h3 class="bilingual" style="color: #1e3a8a;">
+                            <div class="english">Safe & Natural Care</div>
+                            <div class="chinese">安全天然護理</div>
+                        </h3>
+                        <p class="bilingual" style="color: #374151;">
+                            <div class="english">Your family's health is precious to us. Our eco-friendly methods keep your loved ones safe while making everything beautifully clean.</div>
+                            <div class="chinese">您家人的健康對我們來說很珍貴。我們的環保方法在保護您所愛的人安全的同時，讓一切都變得美麗清潔。</div>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Personal Touch Section -->
+                <div style="background: #f8fafc; padding: 2.5rem; border-radius: 20px; margin-top: 3rem; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 class="bilingual" style="color: #1e3a8a; margin-bottom: 1.5rem;">
+                        <div class="english">Why Families Choose Us</div>
+                        <div class="chinese">為什麼家庭選擇我們</div>
+                    </h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+                        <div style="padding: 1rem;">
+                            <div style="background: #1e3a8a; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 0.5rem; font-size: 1rem; font-weight: bold;">20</div>
+                            <p class="bilingual" style="color: #374151; font-weight: bold;">
+                                <div class="english">20 Years of Trust</div>
+                                <div class="chinese">20年的信任</div>
+                            </p>
+                        </div>
+                        <div style="padding: 1rem;">
+                            <div style="background: #1e3a8a; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 0.5rem; font-size: 0.8rem; font-weight: bold;">FAMILY</div>
+                            <p class="bilingual" style="color: #374151; font-weight: bold;">
+                                <div class="english">Family-Owned Care</div>
+                                <div class="chinese">家族式關懷</div>
+                            </p>
+                        </div>
+                        <div style="padding: 1rem;">
+                            <div style="background: #1e3a8a; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 0.5rem; font-size: 0.7rem; font-weight: bold;">PERSONAL</div>
+                            <p class="bilingual" style="color: #374151; font-weight: bold;">
+                                <div class="english">Personal Touch</div>
+                                <div class="chinese">個人化服務</div>
+                            </p>
+                        </div>
+                        <div style="padding: 1rem;">
+                            <div style="background: #1e3a8a; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 0.5rem; font-size: 0.8rem; font-weight: bold;">CARE</div>
+                            <p class="bilingual" style="color: #374151; font-weight: bold;">
+                                <div class="english">Genuine Care</div>
+                                <div class="chinese">真誠關懷</div>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Page -->
+        <div id="services" class="page">
+            <div class="container">
+                <h2 class="bilingual" style="text-align: center; margin-bottom: 2rem;">
+                    <div class="english">Our Professional Services</div>
+                    <div class="chinese">我們的專業服務</div>
+                </h2>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-header">
+                            <h3 class="bilingual">
+                                <div class="english">Commercial & Industrial</div>
+                                <div class="chinese">商業及工業</div>
+                            </h3>
+                        </div>
+                        <div class="service-content">
+                            <ul class="service-list">
+                                <li class="bilingual">
+                                    <div class="english">Commercial & Industrial Buildings</div>
+                                    <div class="chinese">商業及工業大廈</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Shopping Mall Facilities</div>
+                                    <div class="chinese">購物中心設施</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Michelin Restaurants</div>
+                                    <div class="chinese">米其林餐廳</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">High-End Dining Establishments</div>
+                                    <div class="chinese">高端餐飲場所</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Branded Car Dealerships</div>
+                                    <div class="chinese">品牌汽車經銷商</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Chain Stores</div>
+                                    <div class="chinese">連鎖店</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-header">
+                            <h3 class="bilingual">
+                                <div class="english">Public & Educational</div>
+                                <div class="chinese">公共及教育</div>
+                            </h3>
+                        </div>
+                        <div class="service-content">
+                            <ul class="service-list">
+                                <li class="bilingual">
+                                    <div class="english">Schools & Educational Facilities</div>
+                                    <div class="chinese">學校及教育設施</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Government Institutions</div>
+                                    <div class="chinese">政府機構</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Public Leisure Venues</div>
+                                    <div class="chinese">公共休閒場所</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Office Buildings</div>
+                                    <div class="chinese">辦公大樓</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-header">
+                            <h3 class="bilingual">
+                                <div class="english">Specialized Services</div>
+                                <div class="chinese">專業服務</div>
+                            </h3>
+                        </div>
+                        <div class="service-content">
+                            <ul class="service-list">
+                                <li class="bilingual">
+                                    <div class="english">Marble Maintenance & Restoration</div>
+                                    <div class="chinese">大理石保養及修復</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Nano Disinfection Spray Cleaning</div>
+                                    <div class="chinese">納米消毒噴霧清潔</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Post-Construction Cleaning</div>
+                                    <div class="chinese">裝修後清潔</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">High-Altitude Signage Cleaning</div>
+                                    <div class="chinese">高空招牌清潔</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Carpet Deep Cleaning</div>
+                                    <div class="chinese">地毯深度清潔</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-header">
+                            <h3 class="bilingual">
+                                <div class="english">Pest Control Services</div>
+                                <div class="chinese">害蟲防治服務</div>
+                            </h3>
+                        </div>
+                        <div class="service-content">
+                            <ul class="service-list">
+                                <li class="bilingual">
+                                    <div class="english">Professional Inspection & Assessment</div>
+                                    <div class="chinese">專業檢查及評估</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Eco-Friendly Treatments</div>
+                                    <div class="chinese">環保處理方法</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Targeted Extermination</div>
+                                    <div class="chinese">針對性滅蟲</div>
+                                </li>
+                                <li class="bilingual">
+                                    <div class="english">Safe for Humans and Pets</div>
+                                    <div class="chinese">對人類和寵物安全</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Page -->
+        <div id="about" class="page">
+            <div class="container">
+                <div class="about-content">
+                    <h2 class="bilingual" style="text-align: center; margin-bottom: 2rem;">
+                        <div class="english">About Tak Shing Environmental Management</div>
+                        <div class="chinese">關於達成環境管理服務公司</div>
+                    </h2>
+
+                    <div class="bilingual" style="font-size: 1.1rem; margin-bottom: 2rem;">
+                        <div class="english">
+                            For over two decades, Tak Shing Environmental Management Company has been Hong Kong's trusted partner in professional cleaning and environmental services. Founded with a commitment to excellence and reliability, we have built our reputation on delivering exceptional results for both residential and commercial clients across Hong Kong.
+                        </div>
+                        <div class="chinese">
+                            二十多年來，達成環境管理服務公司一直是香港專業清潔和環境服務的可靠合作夥伴。我們以卓越和可靠為承諾而成立，在為香港住宅和商業客戶提供卓越成果方面建立了良好聲譽。
+                        </div>
+                    </div>
+
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h3 class="bilingual">
+                                <div class="english">Our Mission 我們的使命</div>
+                            </h3>
+                            <p class="bilingual">
+                                <div class="english">To provide comprehensive, professional cleaning and environmental management services that exceed our clients' expectations while maintaining the highest standards of safety and environmental responsibility.</div>
+                                <div class="chinese">提供全面、專業的清潔和環境管理服務，超越客戶期望，同時保持最高的安全和環境責任標準。</div>
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <h3 class="bilingual">
+                                <div class="english">Our Experience 我們的經驗</div>
+                            </h3>
+                            <p class="bilingual">
+                                <div class="english">With 20 years of experience serving Hong Kong, we have successfully completed thousands of projects ranging from luxury residential properties to prestigious commercial establishments, including Michelin-starred restaurants and government facilities.</div>
+                                <div class="chinese">憑藉為香港服務20年的經驗，我們已成功完成數千個項目，從豪華住宅物業到著名商業場所，包括米其林星級餐廳和政府設施。</div>
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <h3 class="bilingual">
+                                <div class="english">Leadership Team 領導團隊</div>
+                            </h3>
+                            <p class="bilingual">
+                                <div class="english">Led by Operating Manager and Co-founder Andy Lam (林文浩), our team combines traditional values with modern cleaning technologies to deliver superior results. Mr. Lam's vision has guided our company's growth and commitment to excellence.</div>
+                                <div class="chinese">在營運經理兼聯合創始人林文浩先生的領導下，我們的團隊將傳統價值觀與現代清潔技術相結合，提供卓越成果。林先生的願景指導了我們公司的發展和對卓越的承諾。</div>
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <h3 class="bilingual">
+                                <div class="english">Our Values 我們的價值觀</div>
+                            </h3>
+                            <p class="bilingual">
+                                <div class="english">Trust, professionalism, and environmental responsibility are at the core of everything we do. We believe in building long-term relationships with our clients through consistent, reliable service and transparent communication.</div>
+                                <div class="chinese">信任、專業精神和環境責任是我們所做一切的核心。我們相信通過一致、可靠的服務和透明的溝通與客戶建立長期關係。</div>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contact" class="page">
+            <div class="container">
+                <h2 class="bilingual" style="text-align: center; margin-bottom: 2rem;">
+                    <div class="english">Contact Us</div>
+                    <div class="chinese">聯絡我們</div>
+                </h2>
+
+                <div class="contact-grid">
+                    <div class="contact-form">
+                        <h3 class="bilingual">
+                            <div class="english">Send Us a Message</div>
+                            <div class="chinese">發送訊息給我們</div>
+                        </h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Name 姓名</div>
+                                </label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Phone 電話</div>
+                                </label>
+                                <input type="tel" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Email 電郵</div>
+                                </label>
+                                <input type="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Service Type 服務類型</div>
+                                </label>
+                                <select required>
+                                    <option value="">Select Service 選擇服務</option>
+                                    <option value="home">Home Cleaning 家居清潔</option>
+                                    <option value="office">Office Cleaning 辦公室清潔</option>
+                                    <option value="commercial">Commercial Cleaning 商業清潔</option>
+                                    <option value="deep">Deep Cleaning 深度清潔</option>
+                                    <option value="post-renovation">Post-Renovation 裝修後清潔</option>
+                                    <option value="pest">Pest Control 害蟲防治</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Message 訊息</div>
+                                </label>
+                                <textarea rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="cta-button" style="width: 100%;">
+                                Send Message 發送訊息
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3 class="bilingual">
+                            <div class="english">Get in Touch</div>
+                            <div class="chinese">聯絡方式</div>
+                        </h3>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" style="background: #1e3a8a; color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: bold;">TEL</div>
+                            <div>
+                                <strong>Mobile 手機</strong><br>
+                                6626 4702
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" style="background: #1e3a8a; color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: bold;">EMAIL</div>
+                            <div>
+                                <strong>Email 電郵</strong><br>
+                                takshingemc5678@gmail.com
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" style="background: #1e3a8a; color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: bold;">MAIL</div>
+                            <div>
+                                <strong>Mailing Address 郵寄地址</strong><br>
+                                Hunghom Bay P.O. Box 84111<br>
+                                紅磡灣郵政信箱84111號
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" style="background: #1e3a8a; color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: bold;">HOURS</div>
+                            <div>
+                                <strong class="bilingual">
+                                    <div class="english">Business Hours 營業時間</div>
+                                </strong><br>
+                                <div class="bilingual">
+                                    <div class="english">Monday - Saturday: 8:00 AM - 6:00 PM</div>
+                                    <div class="chinese">星期一至六：上午8時至下午6時</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" style="background: #1e3a8a; color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.6rem; font-weight: bold;">TRUST</div>
+                            <div>
+                                <strong class="bilingual">
+                                    <div class="english">Why Choose Us 為何選擇我們</div>
+                                </strong><br>
+                                <div class="bilingual">
+                                    <div class="english">20 years of trusted service in Hong Kong</div>
+                                    <div class="chinese">在香港20年的可靠服務經驗</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quote Page -->
+        <div id="quote" class="page">
+            <div class="container">
+                <h2 class="bilingual" style="text-align: center; margin-bottom: 2rem;">
+                    <div class="english">Request a Free Quote</div>
+                    <div class="chinese">申請免費報價</div>
+                </h2>
+
+                <div class="quote-form">
+                    <form id="quoteForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Full Name 全名</div>
+                                </label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Phone Number 電話號碼</div>
+                                </label>
+                                <input type="tel" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Email Address 電郵地址</div>
+                                </label>
+                                <input type="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Property Type 物業類型</div>
+                                </label>
+                                <select required>
+                                    <option value="">Select Type 選擇類型</option>
+                                    <option value="residential">Residential 住宅</option>
+                                    <option value="office">Office 辦公室</option>
+                                    <option value="retail">Retail Store 零售店</option>
+                                    <option value="restaurant">Restaurant 餐廳</option>
+                                    <option value="school">School 學校</option>
+                                    <option value="industrial">Industrial 工業</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="bilingual">
+                                <div class="english">Property Address 物業地址</div>
+                            </label>
+                            <input type="text" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="bilingual">
+                                <div class="english">Services Required 所需服務</div>
+                            </label>
+                            <div class="checkbox-group">
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="regular" name="services" value="regular">
+                                    <label for="regular" class="bilingual">
+                                        <div class="english">Regular Cleaning 定期清潔</div>
+                                    </label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="deep" name="services" value="deep">
+                                    <label for="deep" class="bilingual">
+                                        <div class="english">Deep Cleaning 深度清潔</div>
+                                    </label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="post-reno" name="services" value="post-reno">
+                                    <label for="post-reno" class="bilingual">
+                                        <div class="english">Post-Renovation 裝修後清潔</div>
+                                    </label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="carpet" name="services" value="carpet">
+                                    <label for="carpet" class="bilingual">
+                                        <div class="english">Carpet Cleaning 地毯清潔</div>
+                                    </label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="marble" name="services" value="marble">
+                                    <label for="marble" class="bilingual">
+                                        <div class="english">Marble Maintenance 大理石保養</div>
+                                    </label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="pest" name="services" value="pest">
+                                    <label for="pest" class="bilingual">
+                                        <div class="english">Pest Control 害蟲防治</div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Property Size (sq ft) 物業面積 (平方呎)</div>
+                                </label>
+                                <input type="number" min="1">
+                            </div>
+                            <div class="form-group">
+                                <label class="bilingual">
+                                    <div class="english">Preferred Date 首選日期</div>
+                                </label>
+                                <input type="date">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="bilingual">
+                                <div class="english">Additional Details 其他詳情</div>
+                            </label>
+                            <textarea rows="4" placeholder="Please provide any specific requirements or questions... 請提供任何具體要求或問題..."></textarea>
+                        </div>
+
+                        <button type="submit" class="cta-button" style="width: 100%;">
+                            Submit Quote Request 提交報價申請
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="bilingual">
+                        <div class="english">Tak Shing Environmental</div>
+                        <div class="chinese">達成環境管理服務公司</div>
+                    </h3>
+                    <p class="bilingual">
+                        <div class="english">Your trusted cleaning partner for over 20 years in Hong Kong.</div>
+                        <div class="chinese">您在香港超過20年的可靠清潔合作夥伴。</div>
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="bilingual">
+                        <div class="english">Quick Links 快速連結</div>
+                    </h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="#" onclick="showPage('services')" style="color: #9ca3af; text-decoration: none;">Services 服務</a></li>
+                        <li><a href="#" onclick="showPage('about')" style="color: #9ca3af; text-decoration: none;">About Us 關於我們</a></li>
+                        <li><a href="#" onclick="showPage('contact')" style="color: #9ca3af; text-decoration: none;">Contact 聯絡</a></li>
+                        <li><a href="#" onclick="showPage('quote')" style="color: #9ca3af; text-decoration: none;">Get Quote 報價</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="bilingual">
+                        <div class="english">Contact Info 聯絡資訊</div>
+                    </h3>
+                    <p>Tel: 6626 4702</p>
+                    <p>Email: takshingemc5678@gmail.com</p>
+                    <p>Mail: Hunghom Bay P.O. Box 84111</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="bilingual">
+                    <div class="english">&copy; 2024 Tak Shing Environmental Management Company. All rights reserved.</div>
+                    <div class="chinese">&copy; 2024 達成環境管理服務公司。版權所有。</div>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+
+            // Remove active class from all nav buttons
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+
+            // Add active class to clicked nav button
+            event.target.classList.add('active');
+
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Handle contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will contact you within 24 hours.\n\n謝謝您的訊息！我們將在24小時內聯絡您。');
+            this.reset();
+        });
+
+        // Handle quote form submission
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get selected services
+            const selectedServices = [];
+            const checkboxes = document.querySelectorAll('input[name="services"]:checked');
+            checkboxes.forEach(checkbox => {
+                selectedServices.push(checkbox.value);
+            });
+
+            if (selectedServices.length === 0) {
+                alert('Please select at least one service.\n請至少選擇一項服務。');
+                return;
+            }
+
+            alert('Thank you for your quote request! Our team will prepare a detailed quote and contact you within 24 hours.\n\n謝謝您的報價申請！我們的團隊將準備詳細報價並在24小時內聯絡您。');
+            this.reset();
+        });
+
+        // Add smooth scrolling for better UX
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add loading animation
+            document.body.style.opacity = '0';
+            setTimeout(() => {
+                document.body.style.transition = 'opacity 0.5s ease-in';
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
